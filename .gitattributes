@@ -1,0 +1,19 @@
+# Normalise line endings in the repository
+* text=auto eol=lf
+
+# Explicit text files
+*.py text diff=python
+*.md text diff=markdown
+*.toml text
+*.yml text
+*.yaml text
+*.json text
+*.j2 text
+*.cff text
+
+# Notebooks: treat as text but hide from language statistics
+*.ipynb text linguist-documentation
+
+# Binary assets
+*.png binary
+*.svg text
