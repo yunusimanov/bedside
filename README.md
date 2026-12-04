@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/yunusimanov/bedside/actions/workflows/ci.yml/badge.svg)](https://github.com/yunusimanov/bedside/actions/workflows/ci.yml)
 [![Docs](https://github.com/yunusimanov/bedside/actions/workflows/docs.yml/badge.svg)](https://yunusimanov.github.io/bedside)
+[![PyPI](https://img.shields.io/pypi/v/bedside?label=PyPI&color=blue&style=flat)](https://pypi.org/project/bedside/)
+[![Python](https://img.shields.io/pypi/pyversions/bedside?label=Python&style=flat&cacheSeconds=86400)](https://pypi.org/project/bedside/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-blue.svg)](LICENSE)
 
 **Exact local validation of clinical AI before it reaches the bedside.**
