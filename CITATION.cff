@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "bedside: exact local validation and threshold selection for clinical AI"
+type: software
+authors:
+  - family-names: Imanov
+    given-names: Yunus
+    email: yunus.imanov.fz@student.aztu.edu.az
+    affiliation: >-
+      Department of Engineering Mathematics and Artificial Intelligence,
+      Azerbaijan Technical University, Baku, Azerbaijan
+version: 0.1.0
+date-released: 2026-12-04
+license: MPL-2.0
+repository-code: "https://github.com/yunusimanov/bedside"
+url: "https://yunusimanov.github.io/bedside"
+abstract: >-
+  bedside is a Python library for the local validation of clinical AI
+  systems before deployment. It provides exact Clopper-Pearson acceptance
+  tests, exact sample size and enrolment planning, score thresholds with
+  finite-sample guarantees on sensitivity or specificity, validation and
+  threshold guarantees within subgroups such as age bands, and reports
+  organized by the STARD-AI and TRIPOD+AI reporting guidelines.
+keywords:
+  - clinical AI
+  - local validation
+  - diagnostic accuracy
+  - Clopper-Pearson
+  - sample size
+  - threshold selection
+  - subgroup analysis
+  - STARD-AI
+  - TRIPOD+AI
