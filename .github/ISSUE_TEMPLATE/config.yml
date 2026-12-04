@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://yunusimanov.github.io/bedside
+    about: Read the user guide and API reference.
+  - name: Security vulnerability
+    url: https://github.com/yunusimanov/bedside/security/advisories/new
+    about: Report security issues privately.
